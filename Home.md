@@ -115,5 +115,15 @@ Laufzeit: -%
 branch-misses: -%
 
 ```
+346a1f5bce725194
 
+ Performance counter stats for './scanner1 ../llinput' (5 runs):
+
+        1972237155      cycles                                                        ( +-  0.02% )
+        2641177238      instructions              #    1.34  insn per cycle                                              ( +-  0.00% )
+           2123682      L1-dcache-load-misses                                         ( +-  0.39% )
+   <not supported>      LLC-load-misses                                             
+          30327394      branch-misses                                                 ( +-  0.03% )
+
+       0.605874076 seconds time elapsed                                          ( +-  2.29% )
 ```
