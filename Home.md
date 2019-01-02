@@ -21,7 +21,7 @@ perf stat -e cycles -e instructions -e L1-dcache-load-misses -e LLC-load-misses 
 ```
 
 ## 2. flex --full
-[Commit](https://github.com/atmaxinger/ep13/commit/1bbab28f310aefa9c7978030212e1c8f9f9f5ced)
+[Commit 1bbab28](https://github.com/atmaxinger/ep13/commit/1bbab28f310aefa9c7978030212e1c8f9f9f5ced)
 Verwendung des Flag zur höchsten Optimierung.
 ca. 34% Laufzeitverbesserung dafür erhöhte branch-misses
 
@@ -40,7 +40,7 @@ ca. 34% Laufzeitverbesserung dafür erhöhte branch-misses
 ```
 
 ## 3. Initialisierungsfunktion von YY_lex in main Methode verschoben
-[Commit](https://github.com/atmaxinger/ep13/commit/4a219a4934b532c302323b75382c3189929c1d5e)
+[Commit 4a219a4](https://github.com/atmaxinger/ep13/commit/4a219a4934b532c302323b75382c3189929c1d5e)
 Reduziert branch-misses von 2. auf Level von 1.
 
 ```
