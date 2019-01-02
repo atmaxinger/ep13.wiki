@@ -84,3 +84,25 @@ branch-misses: -8%
 
        0.691527938 seconds time elapsed                                          ( +-  3.15% )
 ```
+
+
+## 5. while mit do-while in yylex ersetzen
+[Commit ]()
+
+Laufzeit: %
+
+branch-misses: %
+
+```
+346a1f5bce725194
+
+ Performance counter stats for './scanner1 /nfs/unsafe/httpd/ftp/pub/anton/lvas/effizienz-aufgabe13/llinput' (5 runs):
+
+        2112783382      cycles                                                        ( +-  0.44% )
+        2689254823      instructions              #    1.27  insn per cycle                                              ( +-  0.04% )
+           2973402      L1-dcache-load-misses                                         ( +-  2.99% )
+   <not supported>      LLC-load-misses                                             
+          33669709      branch-misses                                                 ( +-  0.67% )
+
+       0.647227327 seconds time elapsed                                          ( +-  0.47% )
+```
