@@ -25,6 +25,7 @@ perf stat -e cycles -e instructions -e L1-dcache-load-misses -e LLC-load-misses 
 Verwendung des Flag zur höchsten Optimierung.
 
 Laufzeit: -34%
+
 branch-misses: +6%
 
 ```
@@ -46,6 +47,7 @@ branch-misses: +6%
 Reduziert branch-misses von 2. auf Level von 1.
 
 Laufzeit: -3%
+
 branch-misses: -9%
 
 ```
@@ -61,3 +63,14 @@ branch-misses: -9%
 
        0.880321626 seconds time elapsed
 ``` 
+
+## 4. 
+[Commit ](https://github.com/atmaxinger/ep13/commit/)
+
+Laufzeit: %
+
+branch-misses: %
+
+```
+
+```
