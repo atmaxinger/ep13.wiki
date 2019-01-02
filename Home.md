@@ -127,3 +127,24 @@ branch-misses: -10%
 
        0.605874076 seconds time elapsed                                          ( +-  2.29% )
 ```
+
+## 6. Reorder elements of the switch in yylex
+[Commit]()
+
+Laufzeit: -%
+
+branch-misses: -%
+
+```
+346a1f5bce725194
+
+ Performance counter stats for './scanner1 ../llinput' (5 runs):
+
+        1972226619      cycles                                                        ( +-  0.02% )
+        2641153283      instructions              #    1.34  insn per cycle                                              ( +-  0.00% )
+           2125049      L1-dcache-load-misses                                         ( +-  0.60% )
+   <not supported>      LLC-load-misses                                             
+          30329089      branch-misses                                                 ( +-  0.06% )
+
+       0.594117990 seconds time elapsed                                          ( +-  1.78% )
+```
