@@ -107,7 +107,7 @@ branch-misses: -1%
        0.647227327 seconds time elapsed                                          ( +-  0.47% )
 ```
 
-## 5. while mit do-while in yylex ersetzen
+## 6. 
 [Commit ](https://github.com/atmaxinger/ep13/commit/)
 
 Laufzeit: -%
