@@ -72,5 +72,15 @@ Laufzeit: %
 branch-misses: %
 
 ```
+346a1f5bce725194
 
+ Performance counter stats for './scanner1 /nfs/unsafe/httpd/ftp/pub/anton/lvas/effizienz-aufgabe13/llinput' (5 runs):
+
+        2121153471      cycles                                                        ( +-  0.47% )
+        2686289966      instructions              #    1.27  insn per cycle                                              ( +-  0.00% )
+           2923593      L1-dcache-load-misses                                         ( +-  0.51% )
+   <not supported>      LLC-load-misses                                             
+          34032998      branch-misses                                                 ( +-  0.81% )
+
+       0.691527938 seconds time elapsed                                          ( +-  3.15% )
 ```
