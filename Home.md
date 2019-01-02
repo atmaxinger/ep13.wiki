@@ -64,12 +64,12 @@ branch-misses: -9%
        0.880321626 seconds time elapsed
 ``` 
 
-## 4. 
-[Commit ](https://github.com/atmaxinger/ep13/commit/)
+## 4. Kompilieren mit -O3
+[Commit a580c80](https://github.com/atmaxinger/ep13/commit/a580c80ff8431e131fdcaa3f91797de035f08377)
 
-Laufzeit: %
+Laufzeit: -21%
 
-branch-misses: %
+branch-misses: -8%
 
 ```
 346a1f5bce725194
