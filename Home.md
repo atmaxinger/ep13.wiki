@@ -20,7 +20,10 @@ perf stat -e cycles -e instructions -e L1-dcache-load-misses -e LLC-load-misses 
        1.382290204 seconds time elapsed
 ```
 
+Use highest optimization for speed of flex
+
 flex --full
+
 ```
 346a1f5bce725194
 
@@ -34,3 +37,4 @@ flex --full
 
        0.913950635 seconds time elapsed
 ```
+
