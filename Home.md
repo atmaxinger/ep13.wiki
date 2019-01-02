@@ -107,12 +107,12 @@ branch-misses: -1%
        0.647227327 seconds time elapsed                                          ( +-  0.47% )
 ```
 
-## 6. 
-[Commit ](https://github.com/atmaxinger/ep13/commit/)
+## 6. Read from mmap instead of from file
+[Commit cd2f55a](https://github.com/atmaxinger/ep13/commit/cd2f55a7fb8e2d063d1d9b16ee3585822195c763)
 
-Laufzeit: -%
+Laufzeit: -6%
 
-branch-misses: -%
+branch-misses: -10%
 
 ```
 346a1f5bce725194
