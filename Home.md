@@ -3,7 +3,7 @@ Welcome to the ep13 wiki!
 
 # g0
 
-Original:
+## 1. Original:
 
 perf stat -e cycles -e instructions -e L1-dcache-load-misses -e LLC-load-misses -e branch-misses scanner /nfs/unsafe/httpd/ftp/pub/anton/lvas/effizienz-aufgabe13/llinput
 ```
@@ -20,9 +20,10 @@ perf stat -e cycles -e instructions -e L1-dcache-load-misses -e LLC-load-misses 
        1.382290204 seconds time elapsed
 ```
 
-Use highest optimization for speed of flex
-
-flex --full
+## 2. flex --full
+[Commit](https://github.com/atmaxinger/ep13/commit/1bbab28f310aefa9c7978030212e1c8f9f9f5ced)
+Verwendung des Flag zur höchsten Optimierung.
+ca. 34% Laufzeitverbesserung dafür erhöhte branch-misses
 
 ```
 346a1f5bce725194
@@ -37,6 +38,10 @@ flex --full
 
        0.913950635 seconds time elapsed
 ```
+
+## 3. Initialisierungsfunktion von YY_lex in main Methode verschoben
+[Commit](https://github.com/atmaxinger/ep13/commit/4a219a4934b532c302323b75382c3189929c1d5e)
+Reduziert branch-misses von 2. auf Level von 1.
 
 ```
 346a1f5bce725194
