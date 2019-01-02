@@ -38,3 +38,16 @@ flex --full
        0.913950635 seconds time elapsed
 ```
 
+```
+346a1f5bce725194
+
+ Performance counter stats for './scanner1 /nfs/unsafe/httpd/ftp/pub/anton/lvas/effizienz-aufgabe13/llinput':
+
+        2816702970      cycles                                                      
+        3106841288      instructions              #    1.10  insn per cycle                                            
+           2916784      L1-dcache-load-misses                                       
+   <not supported>      LLC-load-misses                                             
+          37309493      branch-misses                                               
+
+       0.880321626 seconds time elapsed
+``` 
