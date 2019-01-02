@@ -87,11 +87,11 @@ branch-misses: -8%
 
 
 ## 5. while mit do-while in yylex ersetzen
-[Commit ]()
+[Commit c89d4f1](https://github.com/atmaxinger/ep13/commit/c89d4f1c14833551fa44c88eda3007f49acdfeba)
 
-Laufzeit: %
+Laufzeit: -7%
 
-branch-misses: %
+branch-misses: -1%
 
 ```
 346a1f5bce725194
@@ -105,4 +105,15 @@ branch-misses: %
           33669709      branch-misses                                                 ( +-  0.67% )
 
        0.647227327 seconds time elapsed                                          ( +-  0.47% )
+```
+
+## 5. while mit do-while in yylex ersetzen
+[Commit ](https://github.com/atmaxinger/ep13/commit/)
+
+Laufzeit: -%
+
+branch-misses: -%
+
+```
+
 ```
