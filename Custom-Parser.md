@@ -29,3 +29,20 @@
 
        1.546460901 seconds time elapsed                                          ( +-  0.93% )
 ```
+
+# Step 1 - Doppelte Überprüfung auf canAccessPmm im Falle eines Kommentars weglassen
+[Commit 8c29b94](https://github.com/atmaxinger/ep13/commit/8c29b94) 
+
+```
+346a1f5bce725194
+
+ Performance counter stats for './scanner2 ../llinput' (5 runs):
+
+        4233252376      cycles                                                        ( +-  0.03% )
+        9205797692      instructions              #    2.17  insn per cycle                                              ( +-  0.00% )
+           3967071      L1-dcache-load-misses                                         ( +-  0.88% )
+   <not supported>      LLC-load-misses                                             
+          56507348      branch-misses                                                 ( +-  0.07% )
+
+       1.306881027 seconds time elapsed                                          ( +-  0.60% )
+```
