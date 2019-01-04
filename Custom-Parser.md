@@ -14,7 +14,7 @@
 ```
 
 # Step 0.5 - is_whitespace und is_lexchar als Makros definieren
-(Commit 37544a5)[https://github.com/atmaxinger/ep13/commit/37544a530f83318f4288e34954551d0e49487875] Auf der lokalen Maschine hat das eine Zeitersparnis von 0,1s gebracht, auf der g0 jedoch verlängerte es die Laufzeit um 0,16s.
+[Commit 37544a5](https://github.com/atmaxinger/ep13/commit/37544a530f83318f4288e34954551d0e49487875) Auf der lokalen Maschine hat das eine Zeitersparnis von 0,1s gebracht, auf der g0 jedoch verlängerte es die Laufzeit um 0,16s.
 
 ```
 346a1f5bce725194
