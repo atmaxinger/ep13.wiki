@@ -46,3 +46,20 @@
 
        1.306881027 seconds time elapsed                                          ( +-  0.60% )
 ```
+
+# Step 2 - Ausstieg aus Schleife wenn Token und Keyword nicht übereinstimmen
+[Commit 8415468](https://github.com/atmaxinger/ep13/commit/8415468) 
+
+```
+346a1f5bce725194
+
+ Performance counter stats for './scanner2 ../llinput' (5 runs):
+
+        4233252376      cycles                                                        ( +-  0.03% )
+        9205797692      instructions              #    2.17  insn per cycle                                              ( +-  0.00% )
+           3967071      L1-dcache-load-misses                                         ( +-  0.88% )
+   <not supported>      LLC-load-misses                                             
+          56507348      branch-misses                                                 ( +-  0.07% )
+
+       1.306881027 seconds time elapsed                                          ( +-  0.60% )
+```
