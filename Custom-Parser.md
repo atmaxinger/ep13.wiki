@@ -63,3 +63,22 @@
 
        1.041368889 seconds time elapsed                                          ( +-  0.90% )
 ```
+
+
+# Step 3 - Verwendung einer TRIE Datenstruktur für Keywords
+[Commit 960c11d](https://github.com/atmaxinger/ep13/commit/960c11d6ca30f300ff1657e524d5e7b5a6eaa125) 
+
+```346a1f5bce725194
+
+ Performance counter stats for './scanner2 ../llinput' (5 runs):
+
+        3008719066      cycles                                                        ( +-  0.09% )
+        4794510048      instructions              #    1.59  insn per cycle                                              ( +-  0.00% )
+           4890346      L1-dcache-load-misses                                         ( +-  0.26% )
+   <not supported>      LLC-load-misses                                             
+          58776930      branch-misses                                                 ( +-  0.11% )
+
+       0.909252600 seconds time elapsed                                          ( +-  1.30% )
+
+```
+
