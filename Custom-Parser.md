@@ -53,13 +53,14 @@
 ```
 346a1f5bce725194
 
- Performance counter stats for './scanner2 ../llinput' (5 runs):
+ Performance counter stats for './scanner2 llinput' (5 runs):
 
-        4233252376      cycles                                                        ( +-  0.03% )
-        9205797692      instructions              #    2.17  insn per cycle                                              ( +-  0.00% )
-           3967071      L1-dcache-load-misses                                         ( +-  0.88% )
+        3964684787      cycles                                                        ( +-  0.07% )
+        7085041965      instructions              #    1.79  insn per cycle                                              ( +-  0.00% )
+           3813764      L1-dcache-load-misses                                         ( +-  0.41% )
    <not supported>      LLC-load-misses                                             
-          56507348      branch-misses                                                 ( +-  0.07% )
+          56581965      branch-misses                                                 ( +-  0.14% )
 
-       1.306881027 seconds time elapsed                                          ( +-  0.60% )
+       1.213738760 seconds time elapsed                                          ( +-  0.84% )
+
 ```
