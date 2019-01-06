@@ -68,6 +68,8 @@
 # Step 3 - Verwendung einer TRIE Datenstruktur für Keywords
 [Commit 1809251](https://github.com/atmaxinger/ep13/commit/1809251335a53fab60657cd1d207fdae9d0d6e1a) 
 
+![Trie](https://upload.wikimedia.org/wikipedia/commons/e/e2/Trie.svg)
+
 ```346a1f5bce725194
 
  Performance counter stats for './scanner2 ../llinput' (5 runs):
