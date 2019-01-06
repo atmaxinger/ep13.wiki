@@ -66,7 +66,7 @@
 
 
 # Step 3 - Verwendung einer TRIE Datenstruktur für Keywords
-[Commit 960c11d](https://github.com/atmaxinger/ep13/commit/960c11d6ca30f300ff1657e524d5e7b5a6eaa125) 
+[Commit 1809251](https://github.com/atmaxinger/ep13/commit/1809251335a53fab60657cd1d207fdae9d0d6e1a) 
 
 ```346a1f5bce725194
 
