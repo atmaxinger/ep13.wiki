@@ -84,3 +84,9 @@
 
 ```
 
+# Step 4 - Verwendung einer TRIE Datenstruktur für Keywords
+[Commit 1809251](https://github.com/atmaxinger/ep13/commit/1809251335a53fab60657cd1d207fdae9d0d6e1a) 
+
+
+```
+```
