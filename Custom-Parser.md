@@ -84,8 +84,8 @@
 
 ```
 
-# Step 4 - Verwendung einer TRIE Datenstruktur für Keywords
-[Commit 1809251](https://github.com/atmaxinger/ep13/commit/1809251335a53fab60657cd1d207fdae9d0d6e1a) 
+# Step 4 - Verbesserung von is_whitespace und is_lexchar
+[Commit 967ef4](https://github.com/atmaxinger/ep13/commit/967ef41302bab27d34a4306b9f6a05ef78bc9b7d) 
 
 
 ```
